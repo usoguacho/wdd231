@@ -36,7 +36,7 @@ function renderMembers(businesses) {
         <span class="badge">${levelNames[business.membershipLevel]}</span>
       </div>
       <div class="business-card-body">
-        <div class="business-image" aria-hidden="true"></div>
+        <img class="business-image" src="${business.image}" alt="${business.name} logo" width="96" height="96" loading="lazy">
         <ul class="business-details">
           <li><strong>Address:</strong> ${business.address}</li>
           <li><strong>Phone:</strong> ${business.phone}</li>

@@ -3,6 +3,7 @@
     {
       "id": 1,
       "name": "Moana Kai Catering",
+      "image": "images/moana-kai.webp",
       "tagline": "Island-style catering for every occasion",
       "address": "4820 W Sahara Ave, Las Vegas, NV 89102",
       "phone": "(702) 555-0142",
@@ -13,6 +14,7 @@
     {
       "id": 2,
       "name": "Talanoa Real Estate Group",
+      "image": "images/talanoa-real-estate.webp",
       "tagline": "Helping island families find home",
       "address": "2300 W Sahara Ave, Las Vegas, NV 89102",
       "phone": "(702) 555-0177",
@@ -23,6 +25,7 @@
     {
       "id": 3,
       "name": "Fetu Fresh Cuts Barbershop",
+      "image": "images/fetu-fresh-cuts.webp",
       "tagline": "Clean fades, warm welcomes",
       "address": "1105 E Charleston Blvd, Las Vegas, NV 89104",
       "phone": "(702) 555-0193",
@@ -33,6 +36,7 @@
     {
       "id": 4,
       "name": "Aloha Accounting & Tax",
+      "image": "images/aloha-accounting-tax.webp",
       "tagline": "Numbers you can trust, service you can feel",
       "address": "3960 Howard Hughes Pkwy, Las Vegas, NV 89169",
       "phone": "(702) 555-0164",
@@ -43,6 +47,7 @@
     {
       "id": 5,
       "name": "Vaka Moving & Storage",
+      "image": "images/vaka-moving-storage.webp",
       "tagline": "Moving your life, respectfully and on time",
       "address": "5480 S Valley View Blvd, Las Vegas, NV 89118",
       "phone": "(702) 555-0128",
@@ -53,6 +58,7 @@
     {
       "id": 6,
       "name": "Lagi Construction & Design",
+      "image": "images/lagi-construction-design.webp",
       "tagline": "Building community, one project at a time",
       "address": "6295 S Pecos Rd, Las Vegas, NV 89120",
       "phone": "(702) 555-0119",
@@ -63,6 +69,7 @@
     {
       "id": 7,
       "name": "Kava & Co. Lounge",
+      "image": "images/kava-co-lounge.webp",
       "tagline": "A gathering place for the community",
       "address": "953 E Sahara Ave, Las Vegas, NV 89104",
       "phone": "(702) 555-0155",
@@ -73,6 +80,7 @@
     {
       "id": 8,
       "name": "Fetuila Events & Rentals",
+      "image": "images/fetuila-events-rentals.webp",
       "tagline": "Celebrations that feel like home",
       "address": "3175 S Rainbow Blvd, Las Vegas, NV 89146",
       "phone": "(702) 555-0186",
@@ -83,6 +91,7 @@
     {
       "id": 9,
       "name": "Sina Boutique",
+      "image": "images/sina-boutique.webp",
       "tagline": "Island prints, everyday style",
       "address": "4300 Meadows Ln, Las Vegas, NV 89107",
       "phone": "(702) 555-0111",

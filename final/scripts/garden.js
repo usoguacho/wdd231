@@ -38,7 +38,6 @@ function plantCardTemplate(plant, favorites) {
     <article class="plant-card" data-id="${plant.id}">
       <img src="${plant.image}" alt="${plant.name} plant" width="600" height="400" loading="lazy" class="plant-photo" onerror="this.onerror=null;this.src='images/hero.svg'">
       <div class="plant-card-top">
-        <img src="images/leaf.svg" alt="" width="28" height="28" loading="lazy" class="plant-icon">
         <h2>${plant.name}</h2>
         <button
           class="favorite-btn ${isFavorite ? "is-favorite" : ""}"

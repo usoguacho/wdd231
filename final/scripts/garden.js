@@ -1,4 +1,6 @@
-// Garden Guide page
+// Garden Guide page logic.
+// Fetches plant data, renders cards, supports category filtering
+
 const DATA_URL = "scripts/data/plants.json";
 const FAVORITES_KEY = "rootedhome-favorite-plants";
 
@@ -34,6 +36,7 @@ function plantCardTemplate(plant, favorites) {
 
   return `
     <article class="plant-card" data-id="${plant.id}">
+      <img src="${plant.image}" alt="${plant.name} plant" width="600" height="400" loading="lazy" class="plant-photo" onerror="this.onerror=null;this.src='images/hero.svg'">
       <div class="plant-card-top">
         <img src="images/leaf.svg" alt="" width="28" height="28" loading="lazy" class="plant-icon">
         <h2>${plant.name}</h2>

@@ -66,7 +66,7 @@ h1, h2, h3 {
   margin: 0;
 }
 
-/* -Header - */
+/* - Header - */
 
 header {
   display: flex;
@@ -161,7 +161,7 @@ nav a:focus-visible {
   color: var(--accent);
 }
 
-/* -Main / shared - */
+/* - Main / shared - */
 
 main {
   width: 100%;
@@ -235,7 +235,7 @@ main {
   color: var(--primary);
 }
 
-/* -Pillar cards (home) - */
+/* - Pillar cards (home) - */
 
 .pillars {
   display: grid;
@@ -275,7 +275,7 @@ main {
   margin: 0;
 }
 
-/* -Footer - */
+/* - Footer - */
 
 footer {
   background-color: var(--primary);
@@ -459,7 +459,7 @@ footer {
   background-color: var(--accent);
 }
 
-/* -Energy & Budget tips -*/
+/* - Energy & Budget tips - */
 
 .tips-grid {
   display: grid;
@@ -531,7 +531,7 @@ footer {
   align-self: flex-start;
 }
 
-/* Thank-you / confirmation */
+/* - Thank-you / confirmation - */
 
 .thankyou {
   background-color: var(--white);
@@ -574,4 +574,15 @@ footer {
   margin: 0;
   font-size: 0.9rem;
   overflow-wrap: anywhere;
+}
+
+.plant-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+  background-color: var(--bg);
 }
